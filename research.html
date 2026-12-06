@@ -4,11 +4,8 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="google-site-verification" content="nVsi-JeoMDlzWb5_vz7a-1x-ZkdvWosW8DDKQxf8r0A">
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.8/dist/katex.min.css" integrity="sha384-GvrOXuhMATgEsSwCs4smul74iXGOixntILdUW9XmUC6+HX0sLNAK3q71HotJqlAn" crossorigin="anonymous">
-  <!-- The loading of KaTeX is deferred to speed up page rendering -->
-  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.8/dist/katex.min.js" integrity="sha384-cpW21h6RZv/phavutF+AuVYrr+dA8xD9zs6FwLpaCct6O9ctzYFfFr4dgmgccOTx" crossorigin="anonymous"></script>
-  <!-- To automatically render math in text elements, include the auto-render extension: -->
-  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.8/dist/contrib/auto-render.min.js" integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05" crossorigin="anonymous" onload="renderMathInElement(document.body);"></script>
+  <meta name="description" content="Research, preprints and publications of Olivier Hénot: computer-assisted proofs, invariant manifolds, connecting orbits and bifurcations">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="styles.css">
   <title>Research — Olivier Hénot</title>
 </head>
@@ -19,8 +16,8 @@
     <a class="id" href="index.html">Olivier Hénot</a>
     <nav class="nav">
       <a href="research.html" aria-current="page">Research</a>
-      <a href="technology.html">Technology</a>
-      <a href="teaching.html">Teaching</a>
+      <a href="software.html">Software</a>
+      <a href="lectures.html">Special lectures &amp; tutorials</a>
     </nav>
   </div>
 </header>
@@ -37,18 +34,17 @@
     <div class="lab"><span class="no">01</span>Overview</div>
     <div class="bd">
       <p class="lede">
-        I specialize in the study of nonlinear differential equations, particularly those set on infinite dimensional spaces, such as delay and partial differential equations.
+        I develop computer-assisted proofs in nonlinear analysis, turning numerical simulations into theorems, with explicit and rigorous error bounds.
       </p>
       <p>
-        I investigate aspects of dynamical system theory, with a focus on invariant manifolds, connecting orbits, as well as bifurcation analysis.
-        This research employs numerical simulations to explore intricate dynamics, which are then rigorously coupled with analytic methods to prove ‘‘what is seen on the screen’’.
-        This process draws from several fields, such as numerical analysis, functional analysis and approximation theory.
+        My work focuses on dynamical systems, such as delay and partial differential equations, where I study invariant manifolds, connecting orbits, bifurcations and the continuation of solutions.
+        A typical result starts from an approximate solution computed numerically and proves that a true solution lies nearby, combining functional analysis, approximation theory and interval arithmetic.
       </p>
       <p>
-        I also have a particular interest for applications, specifically in celestial mechanics.
+        I also develop the open-source <a class="link" href="software.html">software</a> this research relies on.
       </p>
-      <p class="ref" style="margin-top:2rem">
-        → Astronomy picture of the day: <a href="https://apod.nasa.gov/apod/astropix.html" target="_blank">NASA</a>
+      <p>
+        I am especially fond of applications to celestial mechanics.
       </p>
     </div>
   </div>
@@ -56,12 +52,13 @@
 
 <section class="sec" id="preprints">
   <div class="frame">
-    <div class="lab"><span class="no">02</span>Preprints <span class="ct">(3)</span></div>
+    <div class="lab"><span class="no">02</span>Preprints <span class="ct">(4)</span></div>
     <div class="bd">
       <ol class="pubs">
-        <li><span>O. Hénot and J.-P. Lessard, <a class="link" href="https://arxiv.org/abs/2610.22986" target="_blank">Rigorous verification of period-doubling bifurcations in maps</a>, <i>arXiv</i> (2026).</span></li>
-        <li><span>M. Breden and O. Hénot, <a class="link" href="https://arxiv.org/abs/2609.22689" target="_blank">Efficient rigorous continuation via Chebyshev series expansion I</a>, <i>arXiv</i> (2026).</span></li>
-        <li><span>O. Hénot and A. Takayasu, <a class="link" href="https://arxiv.org/abs/2605.07500" target="_blank">Computer-assisted proofs in dynamical systems: a case study of a heteroclinic orbit in the Shimizu–Morioka system</a>, <i>arXiv</i> (2026).</span></li>
+        <li><span>R. Calleja, A. Chenciner, J. Féjoz and O. Hénot, Rotating Eights II: the curious case of Γ<sub>2</sub>, in preparation</span></li>
+        <li><span>O. Hénot and J.-P. Lessard, <a class="link" href="https://arxiv.org/abs/2610.22986" target="_blank">Rigorous verification of period-doubling bifurcations in maps</a>, <i>arXiv</i> (2026)</span></li>
+        <li><span>M. Breden and O. Hénot, <a class="link" href="https://arxiv.org/abs/2609.22689" target="_blank">Efficient rigorous continuation via Chebyshev series expansion I</a>, <i>arXiv</i> (2026)</span></li>
+        <li><span>O. Hénot and A. Takayasu, <a class="link" href="https://arxiv.org/abs/2605.07500" target="_blank">Computer-assisted proofs in dynamical systems: a case study of a heteroclinic orbit in the Shimizu–Morioka system</a>, <i>arXiv</i> (2026)</span></li>
       </ol>
     </div>
   </div>
@@ -72,14 +69,14 @@
     <div class="lab"><span class="no">03</span>Publications <span class="ct">(8)</span></div>
     <div class="bd">
       <ol class="pubs">
-        <li><span>K. E. M. Church, J.-Y. Dai, O. Hénot, P. Lappicy and N. Vassena, <a class="link" href="https://arxiv.org/abs/2504.03058" target="_blank">Global continuation of stable periodic orbits in systems of competing predators</a>, <i>SIAM Journal on Applied Dynamical Systems</i> (2026).</span></li>
-        <li><span>R. Calleja, C. García-Azpeitia, O. Hénot, J.-P. Lessard and J. D. Mireles James, <a class="link" href="https://arxiv.org/abs/2406.17564" target="_blank">From the Lagrange triangle to the figure eight choreography: proof of Marchal's conjecture</a>, <i>Transactions of the American Mathematical Society</i> (2026).</span></li>
-        <li><span>O. Hénot, J.-P. Lessard and J. D. Mireles James, <a class="link" href="https://doi.org/10.1137/23M1562858" target="_blank">Numerical computation of transverse homoclinic orbits for periodic solutions of delay differential equations</a>, <i>SIAM Journal on Applied Dynamical Systems</i>, <b>22</b> (2023), 3093–3129.</span></li>
-        <li><span>J. B. van den Berg, O. Hénot and J.-P. Lessard, <a class="link" href="https://doi.org/10.1088/1361-6544/ad0278" target="_blank">Constructive proofs for localised radial solutions of semilinear elliptic systems on \(\mathbb{R}^d\)</a>, <i>Nonlinearity</i>, <b>36</b> (2023), 6476.</span></li>
-        <li><span>K. E. M. Church, O. Hénot, P. Lappicy, J.-P. Lessard and H. Sprink, <a class="link" href="https://doi.org/10.1007/s10714-022-03054-8" target="_blank">Periodic orbits in Hořava-Lifshitz cosmologies</a>, <i>General Relativity and Gravitation</i>, <b>55</b> (2022), 2.</span></li>
-        <li><span>O. Hénot, J.-P. Lessard and J. D. Mireles James, <a class="link" href="https://doi.org/10.1007/s10884-021-10002-8" target="_blank">Parameterization of unstable manifolds for DDEs: formal series solutions and validated error bounds</a>, <i>Journal of Dynamics and Differential Equations</i>, <b>34</b> (2022), 1285–1324.</span></li>
-        <li><span>O. Hénot, <a class="link" href="https://doi.org/10.3934/jcd.2021013" target="_blank">On polynomial forms of nonlinear functional differential equations</a>, <i>Journal of Computational Dynamics</i>, <b>8</b> (2021), 307–323.</span></li>
-        <li><span>O. Hénot and C. Rousseau, <a class="link" href="https://doi.org/10.1007/s12346-019-00330-y" target="_blank">Spiderweb central configurations</a>, <i>Qualitative Theory of Dynamical Systems</i>, <b>18</b> (2019), 1135–1160.</span></li>
+        <li><span>K. E. M. Church, J.-Y. Dai, O. Hénot, P. Lappicy and N. Vassena, <a class="link" href="https://doi.org/10.1137/25M1748275" target="_blank">Global continuation of stable periodic orbits in systems of competing predators</a>, <i>SIAM Journal on Applied Dynamical Systems</i>, <b>25</b> (2026), 1697–1725 &nbsp;·&nbsp; <a class="link" href="https://arxiv.org/abs/2504.03058" target="_blank">arXiv</a></span></li>
+        <li><span>R. Calleja, C. García-Azpeitia, O. Hénot, J.-P. Lessard and J. D. Mireles James, <a class="link" href="https://doi.org/10.1090/tran/9779" target="_blank">From the Lagrange triangle to the figure eight choreography: proof of Marchal's conjecture</a>, <i>Transactions of the American Mathematical Society</i> (2026) &nbsp;·&nbsp; <a class="link" href="https://arxiv.org/abs/2406.17564" target="_blank">arXiv</a></span></li>
+        <li><span>O. Hénot, J.-P. Lessard and J. D. Mireles James, <a class="link" href="https://doi.org/10.1137/23M1562858" target="_blank">Numerical computation of transverse homoclinic orbits for periodic solutions of delay differential equations</a>, <i>SIAM Journal on Applied Dynamical Systems</i>, <b>22</b> (2023), 3093–3129 &nbsp;·&nbsp; <a class="link" href="https://arxiv.org/abs/2304.00318" target="_blank">arXiv</a></span></li>
+        <li><span>J. B. van den Berg, O. Hénot and J.-P. Lessard, <a class="link" href="https://doi.org/10.1088/1361-6544/ad0278" target="_blank">Constructive proofs for localised radial solutions of semilinear elliptic systems on ℝ<sup><i>d</i></sup></a>, <i>Nonlinearity</i>, <b>36</b> (2023), 6476 &nbsp;·&nbsp; <a class="link" href="https://arxiv.org/abs/2211.16445" target="_blank">arXiv</a></span></li>
+        <li><span>K. E. M. Church, O. Hénot, P. Lappicy, J.-P. Lessard and H. Sprink, <a class="link" href="https://doi.org/10.1007/s10714-022-03054-8" target="_blank">Periodic orbits in Hořava–Lifshitz cosmologies</a>, <i>General Relativity and Gravitation</i>, <b>55</b> (2022), 2 &nbsp;·&nbsp; <a class="link" href="https://arxiv.org/abs/2203.03763" target="_blank">arXiv</a></span></li>
+        <li><span>O. Hénot, J.-P. Lessard and J. D. Mireles James, <a class="link" href="https://doi.org/10.1007/s10884-021-10002-8" target="_blank">Parameterization of unstable manifolds for DDEs: formal series solutions and validated error bounds</a>, <i>Journal of Dynamics and Differential Equations</i>, <b>34</b> (2022), 1285–1324</span></li>
+        <li><span>O. Hénot, <a class="link" href="https://doi.org/10.3934/jcd.2021013" target="_blank">On polynomial forms of nonlinear functional differential equations</a>, <i>Journal of Computational Dynamics</i>, <b>8</b> (2021), 307–323</span></li>
+        <li><span>O. Hénot and C. Rousseau, <a class="link" href="https://doi.org/10.1007/s12346-019-00330-y" target="_blank">Spiderweb central configurations</a>, <i>Qualitative Theory of Dynamical Systems</i>, <b>18</b> (2019), 1135–1160 &nbsp;·&nbsp; <a class="link" href="https://arxiv.org/abs/1810.09915" target="_blank">arXiv</a></span></li>
       </ol>
     </div>
   </div>
